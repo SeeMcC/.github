@@ -1,0 +1,36 @@
+name: User story
+description: Something a user can do, with acceptance criteria. Sits under a Feature.
+type: User Story
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      description: Who wants what, and why.
+      value: |
+        As a …
+        I want …
+        so that …
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How we know it's done. One check per line; Given / When / Then works well.
+      value: |
+        - [ ] Given … when … then …
+        - [ ]
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent feature
+      description: The Feature this story belongs to, e.g. #7. Add it as a sub-issue there too.
+      placeholder: "#"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Designs, links, open questions.
